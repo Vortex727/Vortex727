@@ -37,9 +37,7 @@ The tools doing the heavy lifting,  while I keep moving the goal post.
 Never asks for a raise. Makes its feelings known through the electricity bill.
 
 
-## Currently: FUKKO
-
-A hybrid NVN Switch 2 emulator project, built on Eglantine and Eden. 
-[See what we're building →](https://fukko.dev)
+## Currently: **Ultima Forge**
+Local Inference Engine for the M5 Studio!
 
 **Find me:** [Telegram · @CloudRises](https://t.me/CloudRises) · Discord: **Vortex_vtx**
