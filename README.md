@@ -1,4 +1,4 @@
-## My skillset runs on tokens. My brain runs on coffee.
+## My skillset runs on tokens. My genius runs on coffee.
 
 <p>
   <a href="https://antigravity.google/"><img src="google-ai.svg" width="52" height="52" alt="Google AI" title="Google AI + Antigravity"></a>
