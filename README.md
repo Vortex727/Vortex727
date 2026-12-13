@@ -1,4 +1,4 @@
-## My skillset runs on tokens. My patience runs on coffee.
+## My skillset runs on tokens. My brain runs on coffee.
 
 <p>
   <a href="https://claude.com/product/claude-code"><img src="https://raw.githubusercontent.com/Vortex727/Vortex727/1323fb3791f1841c75e537b37cfab90afe5a0e1c/claude.svg" width="52" height="52" alt="Claude Code" title="Claude Code"></a>
@@ -14,18 +14,18 @@
 
 Local AI, reverse engineering, burning tokens on unreasonable things.
 
-Knowing which AI to bother next, what tools to use.
+Knowing which AI to bother next and what tools to use.
 
-**Google Ai + Antigravity · Claude Code · DeepSeek · Moonshot / Kimi · GLM 5.3**
+**Google AI + Antigravity · Claude Code · DeepSeek · Moonshot / Kimi · GLM 5.3**
 
-**[oh-my-pi](https://omp.sh) + [Tern](https://stencil.so/tern), both by [Stencil Labs](https://stencil.so).** 
-The tools doing the heavy lifting,  while I keep moving the goal post.
+**[oh-my-pi](https://omp.sh) + [Tern](https://stencil.so/tern), both by [Stencil Labs](https://stencil.so).**  
+The tools doing the heavy lifting, while I keep moving the goalposts.
 
 ## What I'm exploring
 
-- **Local AI** — running models on my own hardware, experimenting with abliterated models, and finding out how much memory “enough” actually means.
+- **Local AI** — running models on my own hardware, experimenting with abliterated models, and finding out how much memory "enough" actually means.
 - **Reverse engineering** — following behavior back to its cause.
-- **Automation** — turning repetitive work into scripts, tools, and self improving agent workflows.
+- **Automation** — turning repetitive work into scripts, tools, and self-improving agent workflows.
 - Supervising, rules, benchmarks.
 - **Self-improving pipelines** — every investigation leaves behind better notes, diagnostics, and checks.
 - Find the cause → prove the fix → write it down → improve the next run → benchmark.
@@ -36,8 +36,8 @@ The tools doing the heavy lifting,  while I keep moving the goal post.
 
 Never asks for a raise. Makes its feelings known through the electricity bill.
 
-
 ## Currently: **Ultima Forge**
-Local Inference Engine for the M5 Studio!
+
+Local inference engine for the M5 Studio!
 
 **Find me:** [Telegram · @CloudRises](https://t.me/CloudRises) · Discord: **Vortex_vtx**
