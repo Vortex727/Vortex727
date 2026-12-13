@@ -1,6 +1,7 @@
 ## My skillset runs on tokens. My brain runs on coffee.
 
 <p>
+  <a href="https://antigravity.google/"><img src="google-ai.svg" width="52" height="52" alt="Google AI" title="Google AI + Antigravity"></a>
   <a href="https://claude.com/product/claude-code"><img src="https://raw.githubusercontent.com/Vortex727/Vortex727/1323fb3791f1841c75e537b37cfab90afe5a0e1c/claude.svg" width="52" height="52" alt="Claude Code" title="Claude Code"></a>
   <a href="https://www.deepseek.com/"><img src="https://raw.githubusercontent.com/Vortex727/Vortex727/1323fb3791f1841c75e537b37cfab90afe5a0e1c/deepseek.svg" width="52" height="52" alt="DeepSeek" title="DeepSeek"></a>
   <a href="https://www.kimi.com/"><img src="moonshot.png" width="52" height="52" alt="Moonshot / Kimi" title="Moonshot / Kimi"></a>
