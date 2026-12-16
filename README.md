@@ -1,4 +1,4 @@
-## Skillset runs on tokens. Brain runs on coffee.
+## My Skillset runs on tokens and coffee.
 
 <p>
   <a href="https://antigravity.google/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="52" height="52" alt="Google AI" title="Google AI + Antigravity"></a>
@@ -13,25 +13,23 @@
 
 # Vortex
 
-Local AI, reverse engineering, burning tokens on unreasonable things.
-
-Knowing which AI to bother next and what tools to use.
+Local AI, reverse engineering, burning tokenss.
 
 **Google AI + Antigravity · Claude Code · DeepSeek · Moonshot / Kimi · GLM 5.3**
 
 **[oh-my-pi](https://omp.sh) + [Tern](https://stencil.so/tern), both by [Stencil Labs](https://stencil.so).**  
-The tools doing the heavy lifting, while I keep moving the goalposts.
+The tools doing the heavy lifting, while I keep moving the goalpost.
 
-## What I'm exploring
+## Fun Stuff
 
-- **Local AI** — running models on my own hardware, experimenting with abliterated models, and finding out how much memory "enough" actually means.
-- **Reverse engineering** — following behavior back to its cause.
-- **Automation** — turning repetitive work into scripts, tools, and self-improving agent workflows.
-- Supervising, rules, benchmarks.
-- **Self-improving pipelines** — every investigation leaves behind better notes, diagnostics, and checks.
-- Find the cause → prove the fix → write it down → improve the next run → benchmark.
+- **Local AI** — running models on my own hardware, finding out how much memory is "enough".
+- **Reverse engineering** 
+- **Automation**
+- Min/Maxing, Rules, Benchmarks.
+- **Self-improving pipelines** — every iteration leaves behind better notes, diagnostics, and checks.
+- Cause → fix → log → improve → benchmark.
 
-## My coworker
+## My trusted coworker
 
 ![Mac Studio M5 · 512 GB](https://img.shields.io/badge/Mac_Studio-M5_·_512_GB-333333?style=for-the-badge&logo=apple&logoColor=white)
 
@@ -39,6 +37,6 @@ Never asks for a raise. Makes its feelings known through the electricity bill.
 
 ## Currently: **Ultima Forge**
 
-Local inference engine for the M5 Studio!
+Local inference engine for the M5 Hardware!
 
 **Find me:** [Telegram · @CloudRises](https://t.me/CloudRises) · Discord: **Vortex_vtx**
